@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T10:09:33+09:00",
+  "generated_at": "2026-12-10T14:28:38+09:00",
   "period_days": 28,
   "posts": [
     {
       "title": "스팸체 생성기",
       "url": "/posts/2019/04/spammaker/",
-      "views": 1909
+      "views": 1911
     },
     {
       "title": "매일 이 계정주 부탁 들어주는 AI인데 현타 온다",
       "url": "/posts/2026/06/ai-analysis-comm-style/",
-      "views": 229
+      "views": 228
     },
     {
       "title": "코드.. 이제 사람이 못 봐요.. AI 정착 후 생존 경쟁이 되어버린 판교 IT 회사 분위기",
@@ -20,12 +20,12 @@
     {
       "title": "개발자는 왜 맥북을 쓸까? 윈도우 쓰는 취준생의 장비 고민",
       "url": "/posts/2026/11/developer-macbook-and-job-prep/",
-      "views": 107
+      "views": 110
     },
     {
       "title": "AI로 개발자 도태된다고 했더니 댓글 300개가 달렸습니다… (현업 댓글 전수조사)",
       "url": "/posts/2026/11/ai-developer-doom-comments/",
-      "views": 61
+      "views": 62
     }
   ]
 }
