@@ -267,5 +267,5 @@ suspend fun <T> PromptExecutor.executeStructuredNative(
     </svg>
     <span style="display: inline-block; vertical-align: middle;">이 글은 Gemini 3.5 Flash와 함께 작성되었습니다</span>
   </div>
-  이 포스팅은 판뚜의 여러 행동 데이터를 분석한 기반으로 <b>'판교 뚜벅쵸 페르소나'를 사전에 분석하여</b> 저 고유의 문체와 생각의 흐름을 반영해 작성되었습니다. 제목 개선 피드백 반영, Kotlin 코드 삽입, 8.4MB 이미지의 300KB JPEG 최적화 압축, 그리고 로컬 서버 기동까지의 모든 다듬기 과정 역시 <code>mingus-workspace</code>의 AI 에이전트(<b>Gemini 3.5 Flash</b> 모델)가 단독으로 수행했습니다. AI를 나만의 도구로 엮어 쓴다는 것이 무엇인지, 이 글 자체로 증명합니다.
+  이 포스팅은 제가 직접 구축한 Kotlin 기반 AI 파이프라인 경험과 작업 기록을 바탕으로 정리했습니다. 제목 다듬기, Kotlin 코드 정리, 이미지 최적화 등 편집 보조 과정에서 <code>Gemini 3.5 Flash</code> 모델을 함께 활용했습니다.
 </div>
