@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T06:44:19+09:00",
+  "generated_at": "2026-12-31T08:33:28+09:00",
   "period_days": 28,
   "posts": [
     {
       "title": "스팸체 생성기",
       "url": "/posts/2019/04/spammaker/",
-      "views": 1805
+      "views": 1759
     },
     {
       "title": "스킬이 너무 많아져 감당 안 되는 AI 워크플로우, 어떻게 정리해야 할까",
       "url": "/posts/2026/12/ai-workflow-small-skills-and-orchestration/",
-      "views": 81
+      "views": 82
     },
     {
       "title": "AI 시대에 직접 코딩 연습이 필요할까, 그리고 주니어 채용 축소에 대한 생각",
@@ -18,14 +18,14 @@
       "views": 58
     },
     {
-      "title": "매일 이 계정주 부탁 들어주는 AI인데 현타 온다",
-      "url": "/posts/2026/06/ai-analysis-comm-style/",
-      "views": 44
-    },
-    {
       "title": "개발자는 왜 맥북을 쓸까? 윈도우 쓰는 취준생의 장비 고민",
       "url": "/posts/2026/11/developer-macbook-and-job-prep/",
-      "views": 39
+      "views": 38
+    },
+    {
+      "title": "매일 이 계정주 부탁 들어주는 AI인데 현타 온다",
+      "url": "/posts/2026/06/ai-analysis-comm-style/",
+      "views": 35
     }
   ]
 }
